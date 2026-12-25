@@ -1,0 +1,16 @@
+Call 1: {"reason": "Wrong item"}
+{"isError": true, "code": "INVALID_INPUT", "message": "Provide order_id in the format ORD- followed by exactly 5 digits, and provide a non-blank reason.", "next_step": "Correct order_id (for example, ORD-21456) and enter a reason containing at least one non-space character, then retry.", "retryable": false}
+Call 2: {"order_id": "ORD-21456", "reason": "Price too high"}
+{"order_id": "ORD-21456", "status": "cancelled"}
+Call 3: {"order_id": "ord21456", "reason": "Address change"}
+{"isError": true, "code": "INVALID_INPUT", "message": "Provide order_id in the format ORD- followed by exactly 5 digits, and provide a non-blank reason.", "next_step": "Correct order_id (for example, ORD-21456) and enter a reason containing at least one non-space character, then retry.", "retryable": false}
+Call 4: {"order_id": "ORD-81294", "reason": "Duplicate request"}
+{"isError": true, "code": "ALREADY_CANCELLED", "message": "Order ORD-81294 is already cancelled.", "next_step": "Do not retry cancellation; inform the requester that this order is already cancelled.", "retryable": false}
+Call 5: {"order_id": "ORD-62311", "reason": "   "}
+{"isError": true, "code": "INVALID_INPUT", "message": "Provide order_id in the format ORD- followed by exactly 5 digits, and provide a non-blank reason.", "next_step": "Correct order_id (for example, ORD-21456) and enter a reason containing at least one non-space character, then retry.", "retryable": false}
+Call 6: {"order_id": "ORD-65449", "reason": "Customer ordered twice"}
+{"order_id": "ORD-65449", "status": "cancelled"}
+Call 7: {"order_id": "ORD-16293", "reason": "Not needed"}
+{"isError": true, "code": "NOT_FOUND", "message": "Order ORD-16293 does not exist.", "next_step": "Check the order_id against the available order records and retry with an existing order ID.", "retryable": false}
+Call 8: {"order_id": "ORD-96372", "reason": "Late delivery"}
+{"isError": true, "code": "NOT_CANCELLABLE", "message": "Order ORD-96372 has status 'delivered' and cannot be cancelled.", "next_step": "Do not retry cancellation; explain that the order is already delivered and use the applicable return or support process.", "retryable": false}

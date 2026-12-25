@@ -1,0 +1,14 @@
+test_already_cancelled (test_cancel_order.CancelOrderTests.test_already_cancelled) ... ok
+test_blank_reason_checked_before_status (test_cancel_order.CancelOrderTests.test_blank_reason_checked_before_status) ... ok
+test_delivered_order (test_cancel_order.CancelOrderTests.test_delivered_order) ... ok
+test_invalid_order_id_format (test_cancel_order.CancelOrderTests.test_invalid_order_id_format) ... ok
+test_missing_order_id (test_cancel_order.CancelOrderTests.test_missing_order_id) ... ok
+test_pending_order_is_cancelled (test_cancel_order.CancelOrderTests.test_pending_order_is_cancelled) ... ok
+test_processing_order_is_cancelled (test_cancel_order.CancelOrderTests.test_processing_order_is_cancelled) ... ok
+test_shipped_order (test_cancel_order.CancelOrderTests.test_shipped_order) ... ok
+test_unknown_order (test_cancel_order.CancelOrderTests.test_unknown_order) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK
